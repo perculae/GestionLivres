@@ -1,7 +1,11 @@
+include <stdio.h>
+#include ".h"
+
+
 int main() {
     int choix;
     char titres [TAILLE];
-    char auteurs [TAILLE];
+    char auteurs[TAILLE];
     float prix;
     int quantite;
 
@@ -28,7 +32,7 @@ int main() {
                 MettreJourQuantite(titres, quantite);
                 break;
             case 4:
-                calculertotaledeslivres();
+                calculertotaledeslivres(nb_livres);
                 break;
             case 5:
                 suprimerLivre(titres, auteurs, prix, quantite);
@@ -43,5 +47,3 @@ int main() {
 
     return 0;
 }
-
-    

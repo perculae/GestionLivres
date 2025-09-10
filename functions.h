@@ -1,5 +1,4 @@
-#ifndef FUNCTIONS_H
-#define FUNCTIONS_H
+
 
 #define MAX 100
 #define TAILLE 50
@@ -21,4 +20,3 @@ int totalLivres();
 void mettreAJourQuantite();
 void supprimerLivre();
 
-#endif
